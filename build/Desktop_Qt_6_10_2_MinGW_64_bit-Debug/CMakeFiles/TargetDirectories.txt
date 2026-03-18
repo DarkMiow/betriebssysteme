@@ -1,0 +1,9 @@
+C:/Users/jonas/OneDrive/Dokumente/FUCKINGKILLME/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/FUCKINGKILLME.dir
+C:/Users/jonas/OneDrive/Dokumente/FUCKINGKILLME/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/jonas/OneDrive/Dokumente/FUCKINGKILLME/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/jonas/OneDrive/Dokumente/FUCKINGKILLME/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/list_install_components.dir
+C:/Users/jonas/OneDrive/Dokumente/FUCKINGKILLME/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/install.dir
+C:/Users/jonas/OneDrive/Dokumente/FUCKINGKILLME/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/install/local.dir
+C:/Users/jonas/OneDrive/Dokumente/FUCKINGKILLME/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/install/strip.dir
+C:/Users/jonas/OneDrive/Dokumente/FUCKINGKILLME/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/FUCKINGKILLME_autogen_timestamp_deps.dir
+C:/Users/jonas/OneDrive/Dokumente/FUCKINGKILLME/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/CMakeFiles/FUCKINGKILLME_autogen.dir

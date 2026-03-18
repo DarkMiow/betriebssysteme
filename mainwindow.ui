@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>630</width>
+    <height>318</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QWidget {
+    background-color: #1E1E1E;  
+    color: #F0E0F6;            
+    font-family: 'Segoe UI', sans-serif;
+    font-size: 11pt;
+}
+
+QLabel {
+    font-family: 'Cascadia Code', monospace;
+    font-size: 9pt;
+    color: #D8BFD8;  /* Thistle (light magenta) */
+}
+
+QPushButton {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #6A0DAD, stop:1 #7B1FA2);
+    color: #FFFFFF;
+    border: 1px solid #8A2BE2; 
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #7B1FA2, stop:1 #AB1FA2);  /* Medium purple */
+    border: 1px solid #BA55D3;
+}
+
+QLineEdit, QComboBox {
+    background-color: #1E1E1E; 
+    color: #F0E0F6;
+    border: 1px solid #8A2BE2;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+QListWidget {
+    background-color: #1E1E1E;
+    color: #F0E0F6;
+    border: 1px solid #8A2BE2;
+}
+
+QDialog {
+    background-color: #1E1E1E;
+}
+
+QGroupBox {
+    border: 1px solid #8A2BE2;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 3px;
+    color: #D8BFD8;
+    font-weight: bold;
+}
+
+
+QComboBox QAbstractItemView {
+    background-color: #1E1E1E; 
+    color: #F0E0F6;         
+    selection-background-color: #8A2BE2;  
+    selection-color: #FFFFFF;
+    border: 1px solid #8A2BE2;
+    outline: 0;
+}
+
+/* Optional: simulate a sidebar effect with padding or border */
+QComboBox QAbstractItemView::item:selected {
+    border-left: 4px solid qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #7B1FA2, stop:1 #AB1FA2);  
+    padding-left: 6px;
+}
+
+
+QComboBox:hover, QLineEdit:hover {
+    border: 1px solid #BA55D3;
+}
+
+
+QLineEdit:focus, QComboBox:focus {
+    border: 2px solid #BA55D3;
+    background-color: #2A2A2A;
+}
+
+
+QDialog, QGroupBox {
+    border: 1px solid #8A2BE2;
+    background-color: #1E1E1E;
+    border-radius: 6px;
+    padding: 10px;
+}
+
+
+QListWidget::item:selected {
+    color: #FFFFFF;              
+    border-left: 4px solid qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #7B1FA2, stop:1 #AB1FA2);;  
+    padding-left: 6px;              
+}
+
+
+QListWidget::item:hover {
+    background-color: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #7B1FA2, stop:1 #AB1FA2);;
+    color: #FFFFFF;
+}
+
+QToolTip {
+    background-color: #2A2A2A;
+    color: #F0E0F6;
+    border: 1px solid #8A2BE2;
+    padding: 5px;
+    font-size: 10pt;
+}
+
+QToolBar{
+    color: #FFFFFF;
+    border: 1px solid qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #6A0DAD, stop:1 #7B1FA2);
+    padding: 6px 12px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+
+QToolButton {
+    font-size: 11pt;
+    color: #D8BFD8;
+    border: none;
+    padding: 5px;
+}
+
+QToolButton:hover {
+    background-color: #2b2b2b;
+    border-radius: 5px;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout">
+    <item row="6" column="0" colspan="3">
+     <widget class="QLabel" name="label_3">
+      <property name="text">
+       <string>Speicherzugriffe</string>
+      </property>
+     </widget>
+    </item>
+    <item row="9" column="2">
+     <widget class="QLabel" name="lblResult">
+      <property name="text">
+       <string>Not Yet run</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="0" colspan="3">
+     <widget class="QLineEdit" name="leMaxPages">
+      <property name="text">
+       <string>1200</string>
+      </property>
+     </widget>
+    </item>
+    <item row="1" column="3" rowspan="7">
+     <widget class="QTableWidget" name="tableResults">
+      <attribute name="horizontalHeaderStretchLastSection">
+       <bool>true</bool>
+      </attribute>
+      <column>
+       <property name="text">
+        <string>Strategy</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Page Faults</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Total Accesses</string>
+       </property>
+      </column>
+      <column>
+       <property name="text">
+        <string>Simulated time</string>
+       </property>
+      </column>
+     </widget>
+    </item>
+    <item row="4" column="0" colspan="3">
+     <widget class="QLabel" name="label_4">
+      <property name="text">
+       <string>TLB-Größe</string>
+      </property>
+     </widget>
+    </item>
+    <item row="0" column="0" colspan="3">
+     <widget class="QLabel" name="label">
+      <property name="text">
+       <string>Virtuelle Seiten</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0" colspan="3">
+     <widget class="QLineEdit" name="lePhysicalFrames">
+      <property name="text">
+       <string>256</string>
+      </property>
+     </widget>
+    </item>
+    <item row="5" column="0" colspan="3">
+     <widget class="QLineEdit" name="leTLBSize">
+      <property name="text">
+       <string>16</string>
+      </property>
+     </widget>
+    </item>
+    <item row="7" column="0" colspan="3">
+     <widget class="QLineEdit" name="leSimSteps">
+      <property name="text">
+       <string>5000</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="0" colspan="3">
+     <widget class="QLabel" name="label_2">
+      <property name="text">
+       <string>Physische Frames</string>
+      </property>
+     </widget>
+    </item>
+    <item row="9" column="1">
+     <widget class="QPushButton" name="btnStart">
+      <property name="text">
+       <string>Start</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>630</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
